@@ -1,0 +1,268 @@
+Executed Requests
+
+req 0 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 168
+
+req 1 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 88
+
+req 2 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 192
+
+req 3 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 172
+
+req 4 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 84
+
+req 5 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 40
+
+req 6 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 188
+
+req 7 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 132
+
+req 8 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 160
+
+req 9 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 100
+
+req 10 : 
+hit
+reading from line 188 data: 0
+
+req 11 : 
+hit
+reading from line 188 data: 0
+
+req 12 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 208
+
+req 13 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 156
+
+req 14 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 108
+
+req 15 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 169
+
+req 16 : 
+hit
+reading from line 168 data: 0
+
+req 17 : 
+hit
+reading from line 88 data: 0
+
+req 18 : 
+hit
+reading from line 192 data: 0
+
+req 19 : 
+hit
+reading from line 172 data: 0
+
+req 20 : 
+hit
+reading from line 84 data: 0
+
+req 21 : 
+hit
+reading from line 40 data: 0
+
+req 22 : 
+hit
+reading from line 188 data: 0
+
+req 23 : 
+hit
+reading from line 132 data: 0
+
+req 24 : 
+hit
+reading from line 160 data: 0
+
+req 25 : 
+hit
+reading from line 100 data: 0
+
+req 26 : 
+hit
+reading from line 188 data: 0
+
+req 27 : 
+hit
+reading from line 188 data: 0
+
+req 28 : 
+hit
+reading from line 208 data: 0
+
+req 29 : 
+hit
+reading from line 156 data: 0
+
+req 30 : 
+hit
+reading from line 108 data: 0
+
+req 31 : 
+hit
+reading from line 169 data: 0
+
+req 32 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 109
+
+req 33 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 184
+
+req 34 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 204
+
+req 35 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 41
+
+req 36 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 8
+
+req 37 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 64
+
+req 38 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 248
+
+req 39 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 173
+
+req 40 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 16
+
+req 41 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 48
+
+req 42 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 116
+
+req 43 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 42
+
+req 44 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 220
+
+req 45 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 68
+
+req 46 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 240
+
+req 47 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 189
+
+req 48 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 17
+
+req 49 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 96
+
+req 50 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 69
+
+req 51 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 185
+
+req 52 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 200
+
+req 53 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 97
+
+req 54 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 98
+
+req 55 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 0
+
+req 56 : 
+miss
+reading from memory data: 0
+writing data in cacheline: 124

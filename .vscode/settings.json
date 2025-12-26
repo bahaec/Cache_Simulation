@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "systemc": "cpp",
+        "ostream": "cpp",
+        "iostream": "cpp",
+        "stdbool.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
